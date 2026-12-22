@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Shaft Deflection and Support Movement"
+version: 1.0.0
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/dr-modestagitonga/shaft-deflection-supports"
+authors:
+  - family-names: Gitonga
+    given-names: Modesta
+    affiliation: "Jomo Kenyatta University of Agriculture and Technology"

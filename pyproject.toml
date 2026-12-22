@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shaft-deflection-supports"
+version = "1.0.0"
+description = "Shaft deflection by beam theory, with support movement separated from true bending"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Modesta Gitonga" }]
+keywords = ["beam-theory", "finite-element-method", "machine-design", "engineering-education", "structural-mechanics", "mechanical-engineering", "python"]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4", "matplotlib>=3.8"]
+
+[project.urls]
+Repository = "https://github.com/dr-modestagitonga/shaft-deflection-supports"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["shaft_deflection"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905"]
